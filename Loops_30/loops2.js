@@ -1,0 +1,10 @@
+const varNums = [1,2,3,4,5,6,7,8,9,10]
+
+// const newNums = varNums.map((nums) => nums + 10 )
+
+
+const newNums = varNums
+                  .map((nums) => nums * 10)
+                  .map((nums) => nums + 1)
+                  .filter((nums) =>  nums >= 40) // this is chain rule iss ma hum use kr skta hai bhut sara function 
+console.log(newNums);
