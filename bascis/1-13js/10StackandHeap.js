@@ -7,8 +7,8 @@ let userAnkit = "ankitgupta14"
 let userIpad = userAnkit
 userIpad = "using apple pencile making notes"
 
-console.log(userIpad);
-console.log(userAnkit);
+// console.log(userIpad);
+// console.log(userAnkit);
 
 let userOne = {
     email: "kali@gmail.com",
